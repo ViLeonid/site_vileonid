@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="btn" href="/">Главная<a>
+            <a class="btn" href="/contacts">Контакты</a>
+            <a class="btn" href="/projects">Мои проекты</a>
+        </nav>
+    </header>
+    <div class="container">
+        <h1>Контакты</h1>
+        <div class="card">
+            <p><b>Email:</b> {{ contact.email }}</p>
+            <p><b>Телефон:</b> {{ contact.phone }}</p>
+            <p><b>Telegram:</b> {{ contact.telegram }}</p>
+        </div>
+    </div>
+</body>
+</html>

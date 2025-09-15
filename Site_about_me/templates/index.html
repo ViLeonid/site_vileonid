@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='minion.png') }}">
+    <title>{{ person.name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="btn" href="/">Главная<a>
+            <a class="btn" href="/projects">Мои проекты</a>
+        </nav>
+    </header>
+    <div class="container">
+        <h1>Обо мне</h1>
+        <div class="card">
+            <p><b>Имя:</b> {{ person.name }}</p>
+            <p><b>Фамилия:</b> {{ person.surname }}</p>
+            <p><b>Возраст:</b> {{ person.age }}</p>
+            <p><b>Email:</b> {{ person.email }}</p>
+            <p><b>О себе:</b> {{ person.bio }}</p>
+        </div>
+    </div>
+</body>
+</html>

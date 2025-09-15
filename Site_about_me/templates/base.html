@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Сайт Александра{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='minion.png') }}">
+</head>
+<body>
+    <div class="layout">
+        <nav class="navbar">
+            <a href="/">Главная</a>
+            <a href="/projects">Проекты</a>
+            <a href="/contacts">Контакты</a>
+            <a href="/video">Видео</a>
+        </nav>
+
+        <main class="content">
+            {% block content %}{% endblock %}
+        </main>
+    </div>
+</body>
+</html>
